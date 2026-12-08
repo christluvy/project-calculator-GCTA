@@ -1,3 +1,27 @@
+# Project Calculator GCTA
+
+## Pendahuluan
+Project Calculator GCTA adalah aplikasi kalkulator sederhana yang dibuat untuk membantu pengguna melakukan perhitungan matematika dasar dengan cepat dan akurat. Program ini dikembangkan secara berkelompok sebagai bagian dari mata kuliah CSP1071 dan memanfaatkan Git/GitHub sebagai version control untuk kolaborasi tim.
+
+Fungsi utama program ini adalah menerima input angka dan operator dari pengguna, memprosesnya, lalu menampilkan hasil perhitungan.
+
+## Fitur Utama
+(Christ Antou)
+
+## Panduan Instalasi
+(Grandy Loindong)
+
+## Panduan Menjalankan
+(Pradnya Paramitha)
+
+## Dokumentasi Teknis
+(Tessalonicka Intama)
+
+## Daftar Kontributor
+| Nama | NIM | Link GitHub | Peran |
+|------|-----|-------------|-------|
+| [Christ Antou] | [260211060020] | [christluvy](https://github.com/christluvy) | Project Maintainer |
+
 - **Operasi aritmatika dasar**: penjumlahan, pengurangan, perkalian, dan pembagian.
 - **Validasi input**: program menolak input selain angka dan memberi pesan kesalahan yang jelas.
 - **Penanganan pembagian nol**: program menampilkan peringatan, bukan error atau crash.
