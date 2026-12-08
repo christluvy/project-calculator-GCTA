@@ -1,1 +1,10 @@
-# project-calculator-GCTA
+- **Operasi aritmatika dasar**: penjumlahan, pengurangan, perkalian, dan pembagian.
+- **Validasi input**: program menolak input selain angka dan memberi pesan kesalahan yang jelas.
+- **Penanganan pembagian nol**: program menampilkan peringatan, bukan error atau crash.
+- **Perhitungan berulang**: pengguna dapat menghitung kembali tanpa menjalankan ulang program.
+- **Tampilan hasil yang jelas**: hasil ditampilkan lengkap dengan operasi yang dilakukan.- **Operasi aritmatika dasar**: penjumlahan, pengurangan, perkalian, dan pembagian.
+- **Validasi input**: program menolak input selain angka dan memberi pesan kesalahan yang jelas.
+- **Penanganan pembagian nol**: program menampilkan peringatan, bukan error atau crash.
+- **Perhitungan berulang**: pengguna dapat menghitung kembali tanpa menjalankan ulang program.
+- **Tampilan hasil yang jelas**: hasil ditampilkan lengkap dengan operasi yang dilakukan.
+- | [Grandy Loindong] | [260211060128] | [vctionnn](https://github.com/vctionnn) | Anggota |
