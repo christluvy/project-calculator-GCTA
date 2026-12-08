@@ -9,6 +9,32 @@
 - **Tampilan hasil yang jelas**: hasil ditampilkan lengkap dengan operasi yang dilakukan.
 - | [Grandy Loindong] | [260211060128] | [vctionnn](https://github.com/vctionnn) | Anggota |
 
+## Panduan Instalasi
+
+Pastikan [Python 3](https://www.python.org/downloads/) dan [Git](https://git-scm.com/downloads) sudah terpasang di komputer.
+
+1. Clone repositori:
+   ```bash
+   git clone https://github.com/christluvy/project-calculator-GCTA.git
+   ```
+2. Masuk ke folder proyek:
+   ```bash
+   cd project-calculator-GCTA
+   ```
+
+## Panduan Menjalankan
+
+1. Jalankan program:
+   ```bash
+   python main.py
+   ```
+2. Pilih menu operasi yang muncul di layar.
+3. Masukkan angka sesuai petunjuk.
+4. Lihat hasil perhitungan yang ditampilkan.
+
+**Ditulis oleh:**
+| Nyoman Pradnya Paramitha | 260211060065 | [pradmitha](https://github.com/pradmitha) | Anggota |
+
 ### Flowchart Sistem
 ```mermaid
 flowchart TD
